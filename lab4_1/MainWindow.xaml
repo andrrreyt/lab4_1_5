@@ -1,0 +1,23 @@
+﻿<Window x:Class="ArrayDiagonalZero.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Массив 10x10 с нулевой диагональю" Height="450" Width="600">
+    <Grid Margin="10">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+        </Grid.RowDefinitions>
+
+        <Button x:Name="ProcessArrayButton" 
+                Content="Создать и обработать массив" 
+                Click="ProcessArrayButton_Click"
+                Padding="10" FontSize="14" HorizontalAlignment="Center"/>
+
+        <ScrollViewer Grid.Row="1" Margin="0,15,0,0">
+            <TextBlock x:Name="ArrayOutput" 
+                      TextWrapping="Wrap" 
+                      FontFamily="Consolas" 
+                      FontSize="14"/>
+        </ScrollViewer>
+    </Grid>
+</Window>
